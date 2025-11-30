@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES6",                                
+    "module": "commonjs",                           
+    "rootDir": "./app",                             
+    "outDir": "./out",                              
+    "esModuleInterop": true,                        
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["app/**/*"]                           
+}
